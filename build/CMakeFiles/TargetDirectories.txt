@@ -1,0 +1,3 @@
+/home/homma/test_repo/build/CMakeFiles/test_repo.dir
+/home/homma/test_repo/build/CMakeFiles/edit_cache.dir
+/home/homma/test_repo/build/CMakeFiles/rebuild_cache.dir
